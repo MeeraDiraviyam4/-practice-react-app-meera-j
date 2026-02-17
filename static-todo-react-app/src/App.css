@@ -1,0 +1,38 @@
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+.profile-container {
+  text-align: center;
+}
+
+.profile-container h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.profile-card {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px;
+  max-width: 300px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: inline-block;
+  vertical-align: top;
+}
+
+.profile-card h3 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+.profile-card p {
+  margin: 10px 0;
+}
